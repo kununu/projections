@@ -95,7 +95,7 @@ abstract class AbstractCachedProviderTestCase extends TestCase
             $provider
                 ->expects($this->once())
                 ->method($method)
-                ->with(...$args)
+                ->with(...array_values($args))
                 ->willReturn($data);
         } else {
             $provider

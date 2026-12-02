@@ -27,7 +27,7 @@
     "ext-zlib": "*",
     "jms/serializer": "^3.28",
     "kununu/code-tools": "^6.0",
-    "phpunit/phpunit": "^13.3",
+    "phpunit/phpunit": "^13.4",
     "shipmonk/composer-dependency-analyser": "^1.8",
     "symfony/cache": "^6.4 || ^7.4",
     "symfony/property-access": "^6.4 || ^7.4",
